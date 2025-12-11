@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>For My Niharikee ❤️</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: "Poppins", sans-serif;
+        background: #ffeff7;
+        overflow-x: hidden;
+    }
+
+    audio {
+        display: none;
+    }
+
+    .page {
+        display: none;
+        padding: 50px 20px;
+        min-height: 100vh;
+        text-align: center;
+        animation: fadeIn 1s ease-in-out;
+    }
+
+    .active {
+        display: block;
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(20px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    button {
+        padding: 14px 32px;
+        background: #ff4f8b;
+        color: white;
+        border: none;
+        font-size: 1.2rem;
+        margin-top: 40px;
+        border-radius: 30px;
+        cursor: pointer;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+        transition: 0.2s;
+    }
+    button:hover {
+        background: #ff81ad;
+        transform: scale(1.05);
+    }
+
+    /* ❤️ Heart animation background */
+    .hearts {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        pointer-events: none;
+        overflow: hidden;
+        z-index: -1;
+    }
+    .heart {
+        position: absolute;
+        color: rgba(255,0,90,0.7);
+        font-size: 25px;
+        animation: floatUp 6s linear infinite;
+    }
+    @keyframes floatUp {
+        0% { transform: translateY(100vh) scale(0.5); opacity: 0; }
+        50% { opacity: 1; }
+        100% { transform: translateY(-10vh) scale(1.2); opacity: 0; }
+    }
+
+    /* 🌸 Flower gun blast */
+    .flower {
+        position: absolute;
+        bottom: 0;
+        font-size: 30px;
+        animation: flowerBlast 3s ease-out infinite;
+    }
+    @keyframes flowerBlast {
+        from { transform: translate(0,0) rotate(0deg); opacity: 1; }
+        to { transform: translate(200px,-600px) rotate(360deg); opacity: 0; }
+    }
+
+    .love-lines {
+        font-family: "Dancing Script", cursive;
+        font-size: 2rem;
+        margin-top: 40px;
+        line-height: 1.6;
+        padding: 20px;
+        border: 3px solid #ff8bbb;
+        border-radius: 20px;
+        display: inline-block;
+        backdrop-filter: blur(4px);
+    }
+
+    .photo-box {
+        width: 80%;
+        margin: auto;
+        padding: 20px;
+        border: 3px dashed #ff4f8b;
+        border-radius: 20px;
+    }
+    .photo-box img {
+        width: 30%;
+        margin: 10px;
+        border-radius: 10px;
+        border: 3px solid white;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    }
+
+    .lyric {
+        font-size: 1.8rem;
+        animation: lyricFade 2s ease-in-out forwards;
+        opacity: 0;
+    }
+    @keyframes lyricFade {
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    .burst {
+        position: absolute;
+        font-size: 30px;
+        animation: burstAnim 2s ease-out infinite;
+    }
+    @keyframes burstAnim {
+        from { transform: scale(0) rotate(0deg); opacity: 1; }
+        to { transform: scale(2) rotate(360deg); opacity: 0; }
+    }
+</style>
+</head>
+
+<body>
+
+<!-- GLOBAL MUSIC (ADDED ONCE FOR ALL PAGES) -->
+<audio id="bgMusic" autoplay loop>
+    <source src="AUD-20251211-WA0000.mp3" type="audio/mpeg">
+</audio>
+
+<!-- HEART BACKGROUND -->
+<div class="hearts" id="heartContainer"></div>
+
+<script>
+// Hearts animation
+setInterval(() => {
+    let h = document.createElement("div");
+    h.className = "heart";
+    h.innerHTML = "❤️";
+    h.style.left = Math.random() * 100 + "vw";
+    h.style.animationDuration = 4 + Math.random() * 4 + "s";
+    document.getElementById("heartContainer").appendChild(h);
+    setTimeout(() => h.remove(), 7000);
+}, 300);
+</script>
+
+<!-- PAGE 1 -->
+<div class="page active" id="page1">
+    <h1 style="font-size:3rem; margin-top:150px;">Welcome My Niharikee ❤️</h1>
+
+    <div class="flower" style="left:10%;">🌸</div>
+    <div class="flower" style="left:20%;">🌺</div>
+    <div class="flower" style="right:10%;">💐</div>
+    <div class="flower" style="right:20%;">🌷</div>
+
+    <button onclick="next(2)">Next</button>
+</div>
+
+<!-- PAGE 2 -->
+<div class="page" id="page2">
+    <div class="love-lines">
+        My love, Niharikee…<br>
+        You bring a glow to my life nobody else ever could.<br>
+        Every smile from you is magic.<br>
+        Every moment with you feels like heaven.<br>
+        You are the prettiest feeling my heart has ever known.<br>
+        I adore you more with every passing day.
+    </div>
+
+    <button onclick="next(3)">Entering Into My Heart ❤️</button>
+</div>
+
+<!-- PAGE 3 -->
+<div class="page" id="page3">
+    <p style="font-size:1.6rem; margin-top:60px;">
+        • uk niha jb jb tum meri life mei aati ho tb tb sb acha lgne lgta h...  
+        everything just goes well and i feel so so good by ur presence ❤️<br><br>
+
+        • ik hum jgda bhi krte h lekin mera kbhi intentions nhi hota...  
+        i'm sorry for being stupid sometimes,  
+        but i'll always try ki humari ORGUE na ho 💗<br><br>
+
+        • i just love u so much, meri jaan 💝
+    </p>
+
+    <button onclick="next(4)">New Room</button>
+</div>
+
+<!-- PAGE 4 -->
+<div class="page" id="page4">
+    <h2>I Love You ❤️</h2>
+    <div class="photo-box">
+        <img src="yourphoto1.jpg">
+        <img src="yourphoto2.jpg">
+        <img src="yourphoto3.jpg">
+    </div>
+
+    <button onclick="next(5)">Another Room</button>
+</div>
+
+<!-- PAGE 5 -->
+<div class="page" id="page5">
+    <h2>🎵 Pehla Pehla Pyaar Hai… 🎵</h2>
+
+    <p class="lyric" style="animation-delay:0.5s;">Pehla pehla pyaar hai…</p>
+    <p class="lyric" style="animation-delay:1.8s;">Pehli pehli baar hai…</p>
+    <p class="lyric" style="animation-delay:3s;">Janam kho diya… tumko dekh kar…</p>
+
+    <button onclick="next(6)">Something More</button>
+</div>
+
+<!-- PAGE 6 -->
+<div class="page" id="page6">
+    <p style="font-size:1.6rem; margin-top:80px;">
+        NIHARIKEE…<br><br>
+        i guess i'm deeply in love with you…  
+        tumse baat kiye bina mera din hee nhi nikalta h…  
+        i think about you 24x7…<br><br>
+        my heart sings — tumse hee din hota h… surmayii shaam aati h… tumse hee…<br><br>
+        so i was thinking to confront you…  
+        but i'm shy…  
+        so should we give it a try to be with each other? ❤️
+    </p>
+
+    <button onclick="next(7)">Know More</button>
+</div>
+
+<!-- PAGE 7 -->
+<div class="page" id="page7">
+    <p style="font-size:1.5rem; margin-top:100px;">
+        So Nihaa… should we give a try…?<br><br>
+        This time our relationship will be more mature…  
+        more understanding…  
+        more emotional…<br><br>
+        i'll be more open…  
+        more honest…  
+        more loving…  
+        and always yours 💗<br><br>
+    </p>
+
+    <button onclick="next(8)">Next Page</button>
+</div>
+
+<!-- PAGE 8 -->
+<div class="page" id="page8">
+    <div class="burst" style="top:10%; left:10%;">🌸</div>
+    <div class="burst" style="top:20%; right:10%;">🌺</div>
+    <div class="burst" style="bottom:10%; left:20%;">💐</div>
+    <div class="burst" style="bottom:15%; right:20%;">🌷</div>
+
+    <h1 style="margin-top:140px;">
+        I LOVE YOU SO SO SO SO SO SO MUCH  
+        MY NIHARIKEEEE 💗
+    </h1>
+
+    <p style="font-size:1.4rem; margin-top:20px;">
+        i just hope ki meh apna hrr ek moment tumhare sath enjoy kru…  
+        tumhari smile… tumhari cuteness…  
+        tumhara sb kuch…  
+        makes my day 1000000x better ✨️  
+    </p>
+
+    <h2>THANK YOU ❤️ THE SITE ENDS</h2>
+
+    <br><br>
+
+    <h3>Do you love me? 🥺💗</h3>
+
+    <form style="font-size:1.3rem;">
+        <input type="radio" name="love"> yesss ❤️<br>
+        <input type="radio" name="love"> yess veryyy much 💖<br>
+        <input type="radio" name="love"> yess dushyant i love you tumse bhi jyada 💗<br>
+        <input type="radio" name="love"> yess i love you for infinity ♾️💞<br>
+    </form>
+</div>
+
+<script>
+function next(n) {
+    document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+    document.getElementById("page" + n).classList.add('active');
+}
+</script>
+
+</body>
+</html>
